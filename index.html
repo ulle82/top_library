@@ -21,6 +21,14 @@
             <div class="sidebar-menu">
                 <div class="menu-button">ADD BOOK</div>
             </div>
+            <div class="sidebar-count">
+                <div># of books in library:</div>
+                <div class="book-count counter"></div>
+                <div># of unread books:</div>
+                <div class="unread-count counter"></div>
+                <div># of read books:</div>
+                <div class="read-count counter"></div>
+            </div>
             <div class="sidebar-footer">
                 <a href="https://github.com/ulle82" target="_blank">
                     <svg viewBox="0 0 24 24" fill="currentColor" class="icon-sm">
@@ -37,7 +45,27 @@
             </div>
         </div>
         <div class="main-app">
-            app
+            
+
+        </div>
+    </div>
+    <div class="overlay">
+        <div class="inputBox">
+            <form class="newBook">
+                <h2 class="formHeading">Add new book</h2>
+                <label for="title">Title:</label>
+                <input type="text" name="title" id="title" class="inputBoxes" required>
+                <label for="author">Author:</label>
+                <input type="text" name="author" id="author" class="inputBoxes" required>
+                <label for="pages">No. of pages:</label>
+                <input type="number" name="pages" id="pages" class="inputBoxes" required>
+                <label for="read">Book read?</label>
+                <input type="checkbox" name="read" id="read" class="inputBoxes">
+                <div class="formButtons">
+                    <button class="formButton cancelButton" type="button">Cancel</button>
+                    <button class="formButton submitButton" type="submit">Submit</button>
+                </div>
+            </form>
         </div>
     </div>
 
